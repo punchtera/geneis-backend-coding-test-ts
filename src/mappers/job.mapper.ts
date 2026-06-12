@@ -32,3 +32,10 @@ export function toJobListResponse(
 ): JobListResponse {
   return { concurrency, jobs: jobs.map(toJobResponse) };
 }
+
+export function toJobStatusResponse(job: Job): Pick<JobResponse, "id" | "status"> {
+  return {
+    id: job.id,
+    status: job.status,
+  };
+}

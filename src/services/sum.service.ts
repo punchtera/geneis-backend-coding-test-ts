@@ -3,7 +3,7 @@
  */
 
 /** Simulated processing time, in milliseconds. */
-export const PROCESSING_DELAY_MS = 2000;
+export const PROCESSING_DELAY_MS = 12000;
 
 const delay = (ms: number): Promise<void> =>
   new Promise((resolve) => setTimeout(resolve, ms));
